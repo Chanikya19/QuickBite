@@ -1,0 +1,65 @@
+{
+  "spec_version": "4.0",
+  "target": "delivery_time_min",
+  "numeric_features": [
+    "road_distance_km",
+    "route_duration_free_flow_min",
+    "traffic_delay_ratio",
+    "temperature_c",
+    "precipitation_mm",
+    "wind_speed",
+    "prep_time_estimate_min",
+    "num_items",
+    "hour",
+    "day_of_week",
+    "is_weekend",
+    "courier_to_restaurant_km",
+    "courier_experience_months",
+    "courier_rating",
+    "historical_prep_prior_min",
+    "historical_delivery_prior_min"
+  ],
+  "categorical_onehot_features": [
+    "traffic_source",
+    "prep_time_source",
+    "order_size_class"
+  ],
+  "embedding_features": [
+    "cuisine_group",
+    "weather_code_group",
+    "courier_id"
+  ],
+  "cuisine_groups": [
+    "pizza",
+    "burger",
+    "biryani",
+    "south_indian",
+    "north_indian",
+    "chinese",
+    "street_food",
+    "bakery",
+    "cafe",
+    "other"
+  ],
+  "weather_code_groups": [
+    "Clear",
+    "Cloudy",
+    "Fog",
+    "Rain",
+    "Snow",
+    "Storm"
+  ],
+  "traffic_sources": [
+    "live",
+    "modelled"
+  ],
+  "prep_time_sources": [
+    "verified",
+    "assumed"
+  ],
+  "order_size_classes": [
+    "Small",
+    "Medium",
+    "Large"
+  ]
+}

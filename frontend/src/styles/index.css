@@ -1,0 +1,75 @@
+@import "@fontsource-variable/inter";
+@import "maplibre-gl/dist/maplibre-gl.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --qb-bg: #FAF9F6;
+  --qb-surface: #FFFFFF;
+  --qb-panel: #F3F0EA;
+  --qb-border: #EAE7E2;
+  --qb-text: #20201E;
+  --qb-secondary: #57534E;
+  --qb-muted: #706B63;
+  --qb-accent: #C74326;
+  --qb-accent-hover: #B5381D;
+  --qb-accent-pressed: #9E2E16;
+  --qb-accent-text: #B93B20;
+  --qb-accent-tint: #FDF0ED;
+  --qb-on-accent: #FFFFFF;
+  --qb-success: #1D6E4A;
+  --qb-success-bg: #EAF5F0;
+  --qb-warning: #D99A31;
+  --qb-warning-text: #7C5205;
+  --qb-warning-bg: #FBF3DE;
+}
+
+.dark {
+  --qb-bg: #141412;
+  --qb-surface: #1C1C19;
+  --qb-panel: #24231F;
+  --qb-border: #2F2E2A;
+  --qb-text: #F5F3EE;
+  --qb-secondary: #B8B3AA;
+  --qb-muted: #948F86;
+  --qb-accent: #C74326;
+  --qb-accent-hover: #B5381D;
+  --qb-accent-pressed: #9E2E16;
+  --qb-accent-text: #FF927A;
+  --qb-accent-tint: #2E1A16;
+  --qb-on-accent: #FFFFFF;
+  --qb-success: #3FB580;
+  --qb-success-bg: #132920;
+  --qb-warning: #D99A31;
+  --qb-warning-text: #F2C063;
+  --qb-warning-bg: #2B2211;
+}
+
+html,
+body {
+  background-color: var(--qb-bg);
+  color: var(--qb-text);
+  font-family: "Inter Variable", "Inter", system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.maplibregl-ctrl-attrib {
+  font-size: 11px !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

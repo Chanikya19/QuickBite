@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+node_modules/
+frontend/dist/
+frontend/dist_app/
+frontend/test-results/
+frontend/playwright-report/
+.env
+.env.*
+!.env.example
+backend/data/*.db
+backend/*.db
+ml/data/raw/*.csv
+ml/data/processed/*.csv
+.DS_Store

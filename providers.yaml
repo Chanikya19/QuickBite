@@ -1,0 +1,120 @@
+# QuickBite ETA — Free Provider Configuration, Quotas, Terms & Attributions
+# Verify limits against each provider's current documentation before production scaling.
+
+providers:
+  openfreemap:
+    name: OpenFreeMap Vector Tiles
+    role: Map rendering (MapLibre GL JS style)
+    requires_key: false
+    style_url: https://tiles.openfreemap.org/styles/liberty
+    license: OpenMapTiles / ODbL
+    attribution: "OpenFreeMap, OpenMapTiles, © OpenStreetMap contributors"
+    attribution_url: https://openfreemap.org/
+    terms_note: "No search, routing, or geocoding comes from vector tiles."
+    daily_quota: null
+
+  nominatim:
+    name: OpenStreetMap Nominatim
+    role: Forward and reverse geocoding (submit-only, never per-keystroke)
+    requires_key: false
+    base_url: https://nominatim.openstreetmap.org
+    license: ODbL
+    attribution: "© OpenStreetMap contributors"
+    attribution_url: https://www.openstreetmap.org/copyright
+    rate_limit_per_sec: 1.0
+    daily_quota: 5000
+    cache_ttl_seconds: 604800  # 7 days
+    terms_note: "Max 1 request/sec across entire app via global token bucket; descriptive User-Agent with contact email; no autocomplete."
+
+  ors_geocoding:
+    name: OpenRouteService Geocoding (Pelias)
+    role: Secondary geocoding fallback when ORS_API_KEY is configured
+    requires_key: true
+    env_key: ORS_API_KEY
+    base_url: https://api.openrouteservice.org/geocode
+    license: Apache-2.0 / OpenRouteService Free Plan
+    attribution: "openrouteservice.org by HeiGIT | Map data © OpenStreetMap contributors"
+    attribution_url: https://openrouteservice.org/terms-of-service/
+    rate_limit_per_min: 40
+    daily_quota: 1000
+    cache_ttl_seconds: 604800
+
+  overpass:
+    name: OpenStreetMap Overpass API
+    role: Nearby food business discovery (nodes, ways, relations)
+    requires_key: false
+    instances:
+      - https://overpass-api.de/api/interpreter
+      - https://maps.mail.ru/osm/tools/overpass/api/interpreter
+      - https://overpass.private.coffee/api/interpreter
+      - https://overpass.kumi.systems/api/interpreter
+    license: ODbL
+    attribution: "© OpenStreetMap contributors (ODbL)"
+    attribution_url: https://wiki.openstreetmap.org/wiki/Overpass_API
+    max_concurrent: 2
+    daily_quota: 10000
+    target_daily_budget: 100
+    cache_ttl_seconds: 43200  # 12 hours
+    terms_note: "Cached discovery data is derived from OpenStreetMap under ODbL. Never filters by delivery."
+
+  osrm_local:
+    name: Self-Hosted OSRM (Docker Compose)
+    role: Primary road routing engine when local OSRM extract is running
+    requires_key: false
+    base_url: http://127.0.0.1:5000
+    license: BSD-2-Clause / ODbL
+    attribution: "Routing by OSRM · Map data © OpenStreetMap contributors"
+    attribution_url: http://project-osrm.org/
+    daily_quota: null
+    cache_ttl_seconds: 3600
+
+  ors_routing:
+    name: OpenRouteService Directions (driving-car)
+    role: Secondary road routing engine (requires free ORS_API_KEY)
+    requires_key: true
+    env_key: ORS_API_KEY
+    base_url: https://api.openrouteservice.org/v2/directions/driving-car
+    license: OpenRouteService Free Plan (non-commercial)
+    attribution: "openrouteservice.org by HeiGIT | Map data © OpenStreetMap contributors"
+    attribution_url: https://openrouteservice.org/terms-of-service/
+    rate_limit_per_min: 40
+    daily_quota: 2000
+    cache_ttl_seconds: 3600
+
+  osrm_demo:
+    name: Public OSRM Demo Server (Last Resort)
+    role: Last-resort road routing (non-commercial, 1 req/sec max, never bulk)
+    requires_key: false
+    base_url: https://router.project-osrm.org
+    license: ODbL / Non-commercial demo policy
+    attribution: "OSRM Demo · © OpenStreetMap contributors"
+    attribution_url: https://project-osrm.org/
+    rate_limit_per_sec: 1.0
+    daily_quota: 500
+    cache_ttl_seconds: 3600
+
+  tomtom_traffic:
+    name: TomTom Traffic Flow Segment
+    role: Optional live speed ratio along route (requires free TOMTOM_API_KEY)
+    requires_key: true
+    env_key: TOMTOM_API_KEY
+    base_url: https://api.tomtom.com/traffic/services/4/flowSegmentData/absolute/10/json
+    license: TomTom Free Non-Commercial Tier
+    attribution: "Traffic data © TomTom"
+    attribution_url: https://developer.tomtom.com/
+    daily_quota: 2500
+    cache_ttl_seconds: 300
+    terms_note: "If no key or quota exhausted, UI displays 'Live traffic unavailable' and falls back to 'Modelled, not live' time-of-day prior."
+
+  open_meteo:
+    name: Open-Meteo Forecast API
+    role: Current temperature, precipitation, wind speed, weather code, and timezone
+    requires_key: false
+    base_url: https://api.open-meteo.com/v1/forecast
+    license: CC BY 4.0 (Non-commercial free tier)
+    attribution: "Weather data by Open-Meteo.com"
+    attribution_url: https://open-meteo.com/
+    daily_quota: 10000
+    grid_precision_deg: 0.1
+    cache_ttl_seconds: 900  # 15 minutes
+    terms_note: "Non-commercial academic use; cached per 0.1 degree grid cell for 15 minutes."

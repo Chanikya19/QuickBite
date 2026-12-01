@@ -1,0 +1,81 @@
+{
+  "method": "SHAP KernelExplainer (cached 40-row training background)",
+  "baseline_eta_min": 31.72,
+  "global_importance": [
+    {
+      "feature": "route_duration_free_flow_min",
+      "label": "Free-flow route duration",
+      "mean_abs_shap_min": 3.967
+    },
+    {
+      "feature": "prep_time_estimate_min",
+      "label": "Kitchen preparation time",
+      "mean_abs_shap_min": 1.945
+    },
+    {
+      "feature": "traffic_delay_ratio",
+      "label": "Traffic congestion ratio",
+      "mean_abs_shap_min": 1.575
+    },
+    {
+      "feature": "num_items",
+      "label": "Item count",
+      "mean_abs_shap_min": 1.091
+    },
+    {
+      "feature": "weather_code_group",
+      "label": "Weather condition",
+      "mean_abs_shap_min": 0.775
+    },
+    {
+      "feature": "precipitation_mm",
+      "label": "Precipitation",
+      "mean_abs_shap_min": 0.615
+    },
+    {
+      "feature": "courier_id",
+      "label": "Courier profile",
+      "mean_abs_shap_min": 0.579
+    },
+    {
+      "feature": "road_distance_km",
+      "label": "Road distance",
+      "mean_abs_shap_min": 0.511
+    },
+    {
+      "feature": "cuisine_group",
+      "label": "Cuisine group",
+      "mean_abs_shap_min": 0.45
+    },
+    {
+      "feature": "courier_to_restaurant_km",
+      "label": "Courier-to-restaurant distance",
+      "mean_abs_shap_min": 0.267
+    },
+    {
+      "feature": "courier_rating",
+      "label": "Courier rating",
+      "mean_abs_shap_min": 0.177
+    },
+    {
+      "feature": "hour",
+      "label": "Hour of day",
+      "mean_abs_shap_min": 0.129
+    },
+    {
+      "feature": "order_size_class",
+      "label": "Order size",
+      "mean_abs_shap_min": 0.114
+    },
+    {
+      "feature": "wind_speed",
+      "label": "Wind speed",
+      "mean_abs_shap_min": 0.104
+    },
+    {
+      "feature": "is_weekend",
+      "label": "Weekend flag",
+      "mean_abs_shap_min": 0.102
+    }
+  ]
+}

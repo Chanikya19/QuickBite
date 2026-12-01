@@ -1,0 +1,209 @@
+{
+  "data_source_label": "Synthetic data",
+  "by_weather": [
+    {
+      "weather": "Clear",
+      "count": 10640,
+      "mean_min": 27.39
+    },
+    {
+      "weather": "Cloudy",
+      "count": 5712,
+      "mean_min": 27.89
+    },
+    {
+      "weather": "Fog",
+      "count": 1684,
+      "mean_min": 29.14
+    },
+    {
+      "weather": "Rain",
+      "count": 4047,
+      "mean_min": 33.67
+    },
+    {
+      "weather": "Snow",
+      "count": 681,
+      "mean_min": 33.8
+    },
+    {
+      "weather": "Storm",
+      "count": 1190,
+      "mean_min": 43.82
+    }
+  ],
+  "by_hour": [
+    {
+      "hour": 0,
+      "count": 223,
+      "mean_min": 26.91
+    },
+    {
+      "hour": 1,
+      "count": 200,
+      "mean_min": 26.55
+    },
+    {
+      "hour": 2,
+      "count": 105,
+      "mean_min": 27.47
+    },
+    {
+      "hour": 3,
+      "count": 125,
+      "mean_min": 28.04
+    },
+    {
+      "hour": 4,
+      "count": 114,
+      "mean_min": 27.39
+    },
+    {
+      "hour": 5,
+      "count": 147,
+      "mean_min": 26.89
+    },
+    {
+      "hour": 6,
+      "count": 306,
+      "mean_min": 27.61
+    },
+    {
+      "hour": 7,
+      "count": 483,
+      "mean_min": 26.96
+    },
+    {
+      "hour": 8,
+      "count": 726,
+      "mean_min": 27.76
+    },
+    {
+      "hour": 9,
+      "count": 832,
+      "mean_min": 27.3
+    },
+    {
+      "hour": 10,
+      "count": 1049,
+      "mean_min": 27.36
+    },
+    {
+      "hour": 11,
+      "count": 1724,
+      "mean_min": 27.37
+    },
+    {
+      "hour": 12,
+      "count": 2551,
+      "mean_min": 31.37
+    },
+    {
+      "hour": 13,
+      "count": 2354,
+      "mean_min": 31.32
+    },
+    {
+      "hour": 14,
+      "count": 1453,
+      "mean_min": 31.41
+    },
+    {
+      "hour": 15,
+      "count": 956,
+      "mean_min": 27.5
+    },
+    {
+      "hour": 16,
+      "count": 955,
+      "mean_min": 27.27
+    },
+    {
+      "hour": 17,
+      "count": 1285,
+      "mean_min": 27.0
+    },
+    {
+      "hour": 18,
+      "count": 2279,
+      "mean_min": 31.23
+    },
+    {
+      "hour": 19,
+      "count": 2729,
+      "mean_min": 31.55
+    },
+    {
+      "hour": 20,
+      "count": 2052,
+      "mean_min": 31.2
+    },
+    {
+      "hour": 21,
+      "count": 792,
+      "mean_min": 30.98
+    },
+    {
+      "hour": 22,
+      "count": 376,
+      "mean_min": 27.36
+    },
+    {
+      "hour": 23,
+      "count": 138,
+      "mean_min": 26.88
+    }
+  ],
+  "by_cuisine": [
+    {
+      "cuisine": "bakery",
+      "count": 2357,
+      "mean_min": 24.33
+    },
+    {
+      "cuisine": "cafe",
+      "count": 2435,
+      "mean_min": 25.54
+    },
+    {
+      "cuisine": "street_food",
+      "count": 2411,
+      "mean_min": 27.1
+    },
+    {
+      "cuisine": "south_indian",
+      "count": 2396,
+      "mean_min": 28.41
+    },
+    {
+      "cuisine": "burger",
+      "count": 2355,
+      "mean_min": 29.7
+    },
+    {
+      "cuisine": "chinese",
+      "count": 2307,
+      "mean_min": 31.67
+    },
+    {
+      "cuisine": "other",
+      "count": 2447,
+      "mean_min": 31.75
+    },
+    {
+      "cuisine": "pizza",
+      "count": 2488,
+      "mean_min": 31.95
+    },
+    {
+      "cuisine": "north_indian",
+      "count": 2383,
+      "mean_min": 33.16
+    },
+    {
+      "cuisine": "biryani",
+      "count": 2375,
+      "mean_min": 33.3
+    }
+  ]
+}

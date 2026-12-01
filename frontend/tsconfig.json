@@ -1,0 +1,40 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "useDefineForClassFields": true,
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "strict": true,
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    "types": ["vitest/globals", "@testing-library/jest-dom"]
+  },
+  "include": ["src"],
+  "exclude": [
+    "src/features",
+    "src/layouts",
+    "src/services",
+    "src/pages/customer",
+    "src/pages/behind",
+    "src/components/AppHeader.tsx",
+    "src/components/CartDrawer.tsx",
+    "src/components/CuisineBadge.tsx",
+    "src/components/CustomerNavbar.tsx",
+    "src/components/DemoControlsDrawer.tsx",
+    "src/components/DemoTourController.tsx",
+    "src/components/DockedPipelinePanel.tsx",
+    "src/components/DriverCard.tsx",
+    "src/components/LocationSelectorModal.tsx",
+    "src/components/MapLibreView.tsx",
+    "src/components/RestaurantCard.tsx",
+    "src/hooks/useAppState.tsx",
+    "src/routes/AppRoutes.tsx"
+  ]
+}

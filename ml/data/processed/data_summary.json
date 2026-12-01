@@ -1,0 +1,38 @@
+{
+  "data_source_label": "Synthetic data",
+  "generation_meta": {
+    "source_label": "Synthetic data",
+    "output_path": "C:\\Users\\HP\\Downloads\\QB\\ml\\data\\raw\\deliveries_synthetic.csv",
+    "raw_rows": 24400,
+    "injected_duplicates": 400,
+    "injected_spelling_variants": 625,
+    "injected_missing_cells": 1830,
+    "injected_outliers": 140
+  },
+  "cleaning_log": {
+    "data_source_label": "Synthetic data",
+    "raw_rows": 24400,
+    "duplicates_removed": 400,
+    "categories_normalized": 618,
+    "target_outliers_dropped": 46,
+    "feature_outliers_clipped": 92,
+    "missing_cells_before_impute": 1830,
+    "cleaned_rows": 23954,
+    "split_sizes": {
+      "train": 19163,
+      "val": 2395,
+      "test": 2396
+    },
+    "leakage_guards": [
+      "80:10:10 split performed before any imputer, scaler, or encoder fit",
+      "Median imputer, OneHotEncoder, and StandardScaler fitted on training rows only",
+      "Identical feature_spec.json ordering enforced at training and runtime inference"
+    ]
+  },
+  "target_stats_train": {
+    "mean_min": 29.71,
+    "std_min": 9.81,
+    "p50_min": 28.19
+  },
+  "n_transformed_tabular_features": 23
+}

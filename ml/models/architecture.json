@@ -1,0 +1,52 @@
+{
+  "model_name": "ETA-DNN",
+  "model_version": "quickbite-eta-dnn-v4.0",
+  "quantiles": [
+    0.1,
+    0.5,
+    0.9
+  ],
+  "n_tabular_features": 23,
+  "embeddings": {
+    "cuisine_group": 6,
+    "weather_code_group": 4,
+    "courier_id": 6
+  },
+  "fusion_dim": 39,
+  "dense_layers": [
+    {
+      "name": "dense_1",
+      "activation_layer": "relu_1",
+      "units": 256,
+      "dropout": 0.14,
+      "batch_norm": true
+    },
+    {
+      "name": "dense_2",
+      "activation_layer": "relu_2",
+      "units": 128,
+      "dropout": 0.12,
+      "batch_norm": true
+    },
+    {
+      "name": "dense_3",
+      "activation_layer": "relu_3",
+      "units": 64,
+      "dropout": 0.08,
+      "batch_norm": true
+    },
+    {
+      "name": "dense_4",
+      "activation_layer": "relu_4",
+      "units": 32,
+      "dropout": 0.0,
+      "batch_norm": true
+    }
+  ],
+  "output_names": [
+    "P10",
+    "P50",
+    "P90"
+  ],
+  "trainable_params": 55863
+}
